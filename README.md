@@ -28,29 +28,6 @@
 1. Open the question file — read the `// TODO` comment carefully
 2. Write your solution inside `main()`
 3. Test locally, then push
-4. Go to **Actions** tab → click the latest run → see each question result
-
----
-
-## Checking Results
-
-After every push, GitHub runs all tests automatically.
-
-- **Actions tab → latest run** — expand each question step to see output
-- `✅ PASS` — correct answer
-- `❌ FAIL` — wrong answer (expected vs got is shown)
-
----
-
-## Local Testing
-
-```bash
-# Example for Q03
-javac src/q03/Main.java
-echo "3" | java -cp src/q03 Main
-```
-
----
 
 ## Rules
 
